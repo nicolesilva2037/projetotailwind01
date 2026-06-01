@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fale Conosco - Meu site</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body class="bg-blue-200">
+    <!-- o text-xl vai do xs (extra small) ate o 9xl -->
+    <!-- <h1 class="text-xl text-blue-50 bg-green-500">
+      Testando Tailwind CSS mais claro
+    </h1>
+    <h1 class="text-xl text-blue-300">Testando Tailwind CSS claro escuro</h1>
+    <h1 class="text-xl text-blue-500">Testando Tailwind CSS mais escuro</h1>
+    <h1 class="text-xl text-blue-900">Testando Tailwind CSS escuro demais</h1> -->
+
+    <!-- w = width full; mx = margin eixo X (largura auto), bg=background; -->
+    <div class="w-full mx-auto container bg-blue-50">
+      <!-- iniciando cabeçalho -->
+      <!-- o p-4 significa o padding-4 ou seja, a borda na logo -->
+      <!-- o flex alinha em  linha as divs por padrao, ou seja, flex-row -->
+      <div class="w-full p-4 flex bg-gray-900">
+        <div class="w-3/12">
+          <!-- aqui o width usa 3/12 divisoes -->
+          <img src="imagens/aviao.avif" alt="logotipo site" class="w-20" />
+        </div>
+        <!-- se o de cima usa 3/12, sobra 9/12 aqui -->
+        <div class="w-9/12">
+          <!-- h-full = height full -->
+          <!-- pr-10 = padding right (pode usar o pe = padding end) -->
+          <div class="w-full h-full flex justify-end gap-5 items-center pr-10">
+            <div>
+              <a
+                class="text-md p-4 rounded-xl hover:bg-gray-800 hover:text-white text-gray-200 transition duration-300"
+                href="index.html"
+              >
+                Home
+              </a>
+            </div>
+            <div>
+              <a
+                class="text-md p-4 rounded-xl hover:bg-gray-800 hover:text-white text-gray-200 transition duration-300"
+                href="quem-somos.html"
+                >Quem Somos</a
+              >
+            </div>
+            <div>
+              <!-- p-5=padding 5, rounded-xl=arredondamento da borda, hover:bg-green-700=cor quando coloca o mouse, hover:text-white=cor que fica o texto quando passa o mouse, transition duration=animação de fading com o tempo da animação (300)  -->
+              <a
+                class="text-md p-4 rounded-xl hover:bg-gray-800 hover:text-white text-gray-200 transition duration-300"
+                href="fale-conosco.html"
+                >Fale Conosco</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- fim cabeçalho -->
+
+      <!-- inicio conteudo -->
+      <div class="w-full p-4 flex flex-col gap-4">
+        <div class="w-full gap-4 p-4 bg-gray-900 justify-center">
+          <h1 class="text-xl text-start font-bold text-white">Fale Conosco</h1>
+        </div>
+      </div>
+      <div class="w-full p-2 px-6 flex flex-col gap-4 bg-blue-50">
+        <div class="w-180 flex flex-col gap-4 text-sm">
+          <form class="w-full flex flex-col gap-4">
+            <div class="flex flex-col md:flex-row md:items-center gap-2">
+              <label class="w-20 font-bold">Nome:</label>
+              <input
+                type="text"
+                class="flex-1 p-2 border border-black rounded-lg bg-white"
+                placeholder="Digite seu nome"
+              />
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="flex flex-col md:flex-row md:items-center gap-2">
+                <label class="w-20 font-bold">Telefone:</label>
+                <input
+                  type="text"
+                  class="flex-1 p-2 border border-black rounded-lg bg-white"
+                  placeholder="Digite seu telefone"
+                />
+              </div>
+              <div class="flex flex-col md:flex-row md:items-center gap-2">
+                <label class="font-bold md:text-right pr-2">Email:</label>
+                <input
+                  type="email"
+                  class="flex-1 p-2 border border-black rounded-lg bg-white"
+                  placeholder="Digite seu e-mail"
+                />
+              </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row md:items-start gap-2">
+              <label class="w-20 font-bold pt-2">Mensagem:</label>
+              <textarea
+                rows="4"
+                class="flex-1 p-2 border border-black rounded-lg bg-white"
+                placeholder="Digite sua mensagem"
+              ></textarea>
+            </div>
+            <div class="w-full flex justify-start">
+              <button
+                class="bg-gray-900 text-white py-2 text-center px-4 rounded-lg hover:bg-gray-800 hover:cursor-pointer transition duration-300 w-30"
+              >
+                Enviar <i class="bi bi-send"></i>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="w-full flex flex-col">
+        <div class="w-full p-4 flex flex-col gap-4">
+          <div class="w-full gap-4 p-4 bg-gray-900 justify-center">
+            <h1 class="text-xl text-start font-bold text-white">Contato</h1>
+          </div>
+        </div>
+        <div class="pl-6">
+          <h3 class="text-md text-start flex-col">
+            <i class="bi bi-telephone"></i>
+            <span class="font-bold">Telefone:</span> (11) 99999-1234
+          </h3>
+        </div>
+
+        <div class="pl-6">
+          <h3 class="text-md text-start flex-col">
+            <i class="bi bi-envelope"></i>
+            <span class="font-bold">Email:</span> contato@meusite.com.br
+          </h3>
+        </div>
+
+        <div class="pl-6 mb-5">
+          <h3 class="text-md text-start flex-col">
+            <i class="bi bi-geo-alt"></i>
+            <span class="font-bold">Endereço:</span> Av. Manoel Teixeira de
+            Souza, 701 - Laerte Assumpção, Pindamonhangaba - SP, 12440-620
+          </h3>
+        </div>
+      </div>
+      <div class="w-full">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d42795.930403034916!2d-45.39279498021419!3d-22.914235124721152!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cce60282be7457%3A0x40e045e723dea01d!2s2%C2%B0%20Distrito%20Policial%20de%20Pindamonhangaba%20-%20Pol%C3%ADcia%20Civil%20Sp!5e0!3m2!1spt-BR!2sbr!4v1779280194208!5m2!1spt-BR!2sbr"
+          width="100%"
+          height="250"
+          style="border: 10"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+      <footer>
+        <div class="w-full p-4 flex bg-gray-900">
+          <div class="w-3/12">
+            <img src="imagens/aviao.avif" alt="logotipo site2" class="w-20" />
+          </div>
+          <div class="w-6/12">
+            <div
+              class="w-full h-full flex justify-end items-center gap-10 pr-10"
+            >
+              <div>
+                <a
+                  class="p-4 rounded-xl hover:bg-gray-800 hover:text-white text-gray-200 transition duration-300 text-md"
+                  href="index.html"
+                  >Home</a
+                >
+              </div>
+              <div>
+                <a
+                  class="p-4 rounded-xl hover:bg-gray-800 hover:text-white text-gray-200 transition duration-300 text-md"
+                  href="quem-somos.html"
+                  >Quem Somos</a
+                >
+              </div>
+              <div>
+                <a
+                  class="p-4 rounded-xl hover:bg-gray-800 hover:text-white text-gray-200 transition duration-300 text-md"
+                  href="fale-conosco.html"
+                  >Fale Conosco</a
+                >
+              </div>
+              <!--  -->
+            </div>
+          </div>
+          <div class="w-3/12 justify-center flex items-center gap-10">
+            <div>
+              <a class="hover:text-white text-gray-200 text-xl" href=""
+                ><i class="bi bi-facebook"></i
+              ></a>
+            </div>
+            <div>
+              <a class="hover:text-white text-gray-200 text-xl" href=""
+                ><i class="bi bi-instagram"></i
+              ></a>
+            </div>
+            <div>
+              <a class="hover:text-white text-gray-200 text-xl" href=""
+                ><i class="bi bi-youtube"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

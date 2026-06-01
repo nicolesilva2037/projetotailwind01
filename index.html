@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home - Meu Site</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body class="bg-blue-200">
+    <!-- w = width full; mx = margin eixo X (largura auto), bg=background; -->
+    <div class="w-full mx-auto container bg-blue-100">
+      <!-- iniciando cabeçalho -->
+      <!-- o p-4 significa o padding-4 ou seja, a borda na logo -->
+      <!-- o flex alinha em  linha as divs por padrao, ou seja, flex-row -->
+      <div class="w-full p-4 flex bg-gray-900">
+        <div class="w-3/12">
+          <!-- aqui o width usa 3/12 divisoes -->
+          <img src="imagens/aviao.avif" alt="logotipo site" class="w-20" />
+        </div>
+        <!-- se o de cima usa 3/12, sobra 9/12 aqui -->
+        <div class="w-9/12">
+          <!-- h-full = height full -->
+          <!-- pr-10 = padding right (pode usar o pe = padding end) -->
+          <div class="w-full h-full flex justify-end gap-5 items-center pr-10">
+            <div>
+              <a
+                class="text-md p-4 rounded-xl hover:bg-gray-800 hover:text-white text-gray-200 transition duration-300"
+                href=""
+              >
+                Home
+              </a>
+            </div>
+            <div>
+              <a
+                class="text-md p-4 rounded-xl hover:bg-gray-800 hover:text-white text-gray-200 transition duration-300"
+                href="quem-somos.html"
+                >Quem Somos</a
+              >
+            </div>
+            <div>
+              <!-- p-5=padding 5, rounded-xl=arredondamento da borda, hover:bg-green-700=cor quando coloca o mouse, hover:text-white=cor que fica o texto quando passa o mouse, transition duration=animação de fading com o tempo da animação (300)  -->
+              <a
+                class="text-md p-4 rounded-xl hover:bg-gray-800 hover:text-white text-gray-200 transition duration-300"
+                href="fale-conosco.html"
+                >Fale Conosco</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- fim cabeçalho -->
+      <div
+        class="w-full h-96 bg-[url(imagens/banner2.jpg)] bg-cover bg-center flex flex-col justify-end items-center pb-10"
+      >
+        <h1 class="text-4xl text-shadow font-bold text-black">Meu Site</h1>
+        <h4 class="text-lg text-shadow-lg text-black">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor, iste.
+        </h4>
+        <button
+          class="text-white bg-blue-700 px-5 py-2 rounded-xl hover:bg-blue-500 hover:cursor-pointer transition duration-350"
+        >
+          Ver mais
+        </button>
+      </div>
+      <!-- fim banner -->
+      <!-- inicio conteudo -->
+      <div class="w-full flex flex-col md:flex-row gap-4 p-4 bg-blue-200">
+        <div
+          class="w-full flex flex-col gap-4 shadow-[0_0_10px_black] bg-blue-50"
+        >
+          <img
+            src="https://picsum.photos/1920/1080?random=1"
+            alt="caixa 1"
+            class="w-full"
+          />
+          <h2 class="text-xl text-center font-bold">Titulo 01</h2>
+          <p class="text-justify px-4 pb-4 text-sm">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa
+            aspernatur illo, voluptatem vero architecto corrupti, saepe dicta
+            corporis rem praesentium, nisi beatae eveniet ducimus sunt natus
+            unde dignissimos mollitia tempora libero sint eius! Possimus aut
+            dolorum vitae, sapiente iste molestiae quae. Libero, vitae nisi!
+            Dignissimos nam quos cupiditate consectetur corporis!
+          </p>
+        </div>
+        <div
+          class="w-full flex flex-col gap-4 shadow-[0_0_10px_black] bg-blue-50"
+        >
+          <img
+            src="https://picsum.photos/1920/1080?random=2"
+            alt="caixa 2"
+            class="w-full"
+          />
+          <h2 class="text-xl text-center font-bold">Titulo 02</h2>
+          <p class="text-justify px-4 pb-4 text-sm">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque
+            quaerat architecto aspernatur nesciunt id modi nemo aut aperiam,
+            dolore minima molestiae dolor ex inventore veritatis quis sint fugit
+            cupiditate. Soluta quod doloribus odit corrupti suscipit delectus
+            excepturi harum, quam obcaecati totam nobis laborum commodi deleniti
+            laboriosam, illum sed ut incidunt?
+          </p>
+        </div>
+        <div
+          class="w-full flex flex-col gap-4 shadow-[0_0_10px_black] bg-blue-50"
+        >
+          <img
+            src="https://picsum.photos/1920/1080?random=3"
+            alt="caixa 3"
+            class="w-full"
+          />
+          <h2 class="text-xl text-center font-bold">Titulo 03</h2>
+          <p class="text-justify px-4 pb-4 text-sm">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. A
+            voluptatum, unde sequi quam obcaecati aliquam nisi aut quidem eum
+            assumenda deleniti commodi ab modi nostrum impedit doloribus fugiat
+            aliquid sit, dolore numquam. Adipisci, qui laudantium! Ad ipsa
+            deleniti, facilis sit ducimus quisquam illo soluta aperiam iure
+            nesciunt excepturi. Molestias, harum.
+          </p>
+        </div>
+      </div>
+      <footer>
+        <div class="w-full p-4 flex bg-gray-900">
+          <div class="w-3/12">
+            <img src="imagens/aviao.avif" alt="logotipo site2" class="w-20" />
+          </div>
+          <div class="w-6/12">
+            <div
+              class="w-full h-full flex justify-end items-center gap-10 pr-10"
+            >
+              <div>
+                <a
+                  class="p-4 rounded-xl hover:bg-gray-800 hover:text-white text-gray-200 transition duration-300 text-md"
+                  href="index.html"
+                  >Home</a
+                >
+              </div>
+              <div>
+                <a
+                  class="p-4 rounded-xl hover:bg-gray-800 hover:text-white text-gray-200 transition duration-300 text-md"
+                  href="quem-somos.html"
+                  >Quem Somos</a
+                >
+              </div>
+              <div>
+                <a
+                  class="p-4 rounded-xl hover:bg-gray-800 hover:text-white text-gray-200 transition duration-300 text-md"
+                  href="fale-conosco.html"
+                  >Fale Conosco</a
+                >
+              </div>
+              <!--  -->
+            </div>
+          </div>
+          <div class="w-3/12 justify-center flex items-center gap-10">
+            <div>
+              <a class="hover:text-white text-gray-200 text-xl" href=""
+                ><i class="bi bi-facebook"></i
+              ></a>
+            </div>
+            <div>
+              <a class="hover:text-white text-gray-200 text-xl" href=""
+                ><i class="bi bi-instagram"></i
+              ></a>
+            </div>
+            <div>
+              <a class="hover:text-white text-gray-200 text-xl" href=""
+                ><i class="bi bi-youtube"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
